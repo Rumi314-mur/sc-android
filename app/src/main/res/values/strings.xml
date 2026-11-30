@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Recorder</string>
+    <string name="notification_channel_name">Screen Recording</string>
+    <string name="notification_channel_description">Displays an ongoing notification while recording your screen.</string>
+    <string name="notification_title_recording">Recording screen</string>
+    <string name="notification_text_silent">Silent · Tap Stop to save</string>
+    <string name="notification_text_microphone">Microphone audio · Tap Stop to save</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>
